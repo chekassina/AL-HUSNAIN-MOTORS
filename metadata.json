@@ -1,0 +1,6 @@
+{
+  "name": "Al Husnain Motors Ltd",
+  "description": "Secure premium vehicle booking and import portal for BMW, Land Cruiser LC300, G-Wagon G63, and Porsche Taycan Turbo S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
